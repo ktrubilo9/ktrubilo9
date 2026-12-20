@@ -1,9 +1,10 @@
 # Hi, I'm Konrad 👋
 
-Junior Software Engineer working with C++, and building backend systems in Go. Based in Poland.
+Junior Software Engineer working with C++, and building backend systems in Go.
 
 I'm interested in systems programming, networking, concurrency and observability. 
-Outside C++, I build backend projects in Go.
+
+Based in Poland.
 
 ## Featured projects
 
