@@ -8,10 +8,11 @@ Based in Poland.
 
 ## Featured projects
 
-### [PacketLens](https://github.com/ktrubilo9/packetlens) · C++17
+### [PacketLens](https://github.com/ktrubilo9/packetlens) · C++20
 Command-line packet sniffer for Linux. Captures live traffic with raw
-sockets, reads PCAP files and decodes Ethernet, IPv4, TCP and UDP headers.
-`CMake` `Catch2` `Raw sockets`
+sockets, reads and writes PCAP files, decodes Ethernet, IPv4, TCP, UDP and
+ICMP, and summarises the largest flows. Decoder and PCAP reader are fuzz-tested.
+`CMake` `Catch2` `libFuzzer` `Raw sockets`
 
 ### [Edge Proxy](https://github.com/ktrubilo9/edge-proxy) · Go
 Reverse proxy and edge gateway with health-aware load balancing, rate
